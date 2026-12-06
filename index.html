@@ -117,15 +117,17 @@ section[id]{scroll-margin-top:96px}
 <div style="display: flex; flex-direction: column; gap: 14px">
 <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">What I did</h3>
 <ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.6; color: #E7E9F0">
-<li>Proposed and led architecture changes that made NG Slots modular: per-game prefabs and Asset Bundles, with each minigame as its own Unity package and Git submodule.</li>
+<li>Design the architecture following SOLID and best practices; proposed and led the move of NG Slots to a modular architecture: each slot game and mini game loads as Asset Bundles, mini games live in their own Git submodules, and shared tools and services (Editor tools, a custom ads service) are Unity packages.</li>
 <li>Built core gameplay systems: 3D character behavior with navigation, animation controllers and custom shaders, object interactions, VFX and 2D/3D UI.</li>
 <li>Developed multiplayer Roblox gameplay in Lua: player state management, disguise mechanics and session synchronization.</li>
-<li>Calculate game probabilities and balancing for casino mechanics.</li>
+<li>Calculate game probabilities, RTP and balancing for casino mechanics, with balance sheets so mechanics can be tuned remotely.</li>
 <li>Proposed game design and user flow improvements; a full sprint was built around my suggestions.</li>
 <li>Built and supported LiveOps features, backend-driven systems and production releases, with profiling-driven performance work.</li>
 <li>Set up Firebase Remote Config personalization, which automatically picks the best-performing config value for each player.</li>
+<li>Monitor app stability: fix and follow up Crashlytics and Bugsnag issues, send key game events (sign-in or Firebase initialization failures) to Slack channels via webhooks, and wrote Firebase Cloud Functions for threshold alerts and scheduled cleanup of old data.</li>
+<li>Set up test and live build profiles (settings, Android/iOS icons, keys) that automated the release build process; write tests and QA instructions for my features.</li>
 <li>Developed backend services and REST APIs in C# / .NET, PHP and MySQL for player data, feature flags, progression and server-side validation.</li>
-<li>Set up the team's Git workflow (feature branches, pull requests, code review), interview new developers, and introduced AI tools into development and code review.</li>
+<li>Set up the team's Git workflow (feature branches, pull requests, code review), interview new developers, and integrated AI tools into all of our development processes.</li>
 <li>Drive a backlog of technical improvements, agreeing priorities with management and the CTO.</li>
 </ul>
 </div>
